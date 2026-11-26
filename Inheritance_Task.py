@@ -36,3 +36,16 @@ bike = Bike("Pulsar","NS160","160 CC",45)
 car.display_details()
 bike.display_details()
 
+
+Output : 
+
+Car Details
+Brand :  Santro
+Model :  Xking
+Fuel type :  Petrol
+No of seats :  5
+Bike Details
+Brand :  Pulsar
+Model :  NS160
+Engine_capacity :  160 CC
+Mileage :  45
