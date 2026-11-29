@@ -33,3 +33,10 @@ intern_emp = Intern(500, 22)
 print("Permanent Employee Salary :", permanent_emp.calculate_salary())
 print("Contract Employee Salary  :", contract_emp.calculate_salary())
 print("Intern Salary             :", intern_emp.calculate_salary())
+
+
+Output :
+
+Permanent Employee Salary : 60000
+Contract Employee Salary  : 48000
+Intern Salary             : 11000
