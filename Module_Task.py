@@ -43,3 +43,24 @@ if (today.month, today.day) < (dob.month, dob.day):
 
 print(f"Current age : ",age ,"years")
 print(f"DOB : ",dob.strftime("%d-%m-%Y"))
+
+---------------------------------------------------------------------
+Output : 
+
+Enter a number: 45
+Square root  : 6.708203932499369
+Factorial :  119622220865480194561963161495657715064383733760000000000
+floor :  45
+ceiling :  45
+-----------------------------------------------------------------------
+random number :  18
+Enter your guess : 45
+Too high
+Enter your guess : 45
+Too high
+Enter your guess : 18
+Correct
+------------------------------------------------------------------------
+Enter your DOB (dd-mm-yyyy) : 9-9-1999
+Current age :  27 years
+DOB :  09-09-1999
