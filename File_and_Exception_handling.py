@@ -44,6 +44,22 @@ for line in lines:
 
 print("total number of lines: ",len(lines))
 
+-----------------------------------------------
+output : 
+
+Please enter your index number: 0
+Naveen
+-----------------------------------------------
+Enter your name: Naveen R
+Enter your age: 29
+Enter your course: Fullstack
+-----------------------------------------------
+Hi Im naveen
+I completed BE-EEE at 2018
+I have an 7 years experience in IT
+Currently im working in Chennai
+I have done the fullstack developer course
+total number of lines:  5
 
 
 
