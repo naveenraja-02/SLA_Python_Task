@@ -18,14 +18,15 @@ t1 = threading.Thread(target=studying)
 t2 = threading.Thread(target=exercising)
 t3 = threading.Thread(target=playing)
 
-# t1.start()
-# t2.start()
-# t3.start()
+t1.start()
+t2.start()
+t3.start()
 
-# t1.join()
-# t2.join()
-# t3.join()
+t1.join()
+t2.join()
+t3.join()
 
+# ----------------------------------------------------------------------------------------
 
 import time
 import threading
